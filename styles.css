@@ -552,6 +552,20 @@ a:focus-visible,
 @media (max-width: 720px) {
   .project { grid-template-columns: 1fr; }
   .project-reverse .project-media { order: 0; }
+
+  /* The nav was one non-wrapping flex row. Its six links need 606px beside
+     the name, so on a phone the last items ran past the screen edge, and
+     body { overflow-x: hidden } clipped them with no way to scroll across.
+     Let the row wrap onto its own line instead. */
+  .nav { flex-wrap: wrap; row-gap: 4px; padding: 9px 20px; }
+  .brand { font-size: 0.98rem; }
+  .nav-links {
+    flex-wrap: wrap;
+    width: 100%;
+    min-width: 0;
+    gap: 4px 14px;
+  }
+  .nav-links a { font-size: 0.78rem; }
 }
 
 /* ---------- ACCESSIBILITY ---------- */
