@@ -51,6 +51,7 @@
       <a href="#experience">Experience</a>
       <a href="#certs">Certifications</a>
       <a href="#work">Work</a>
+      <a href="#open-source">Open source</a>
       <a href="#education">Education</a>
       <a href="#story">Story</a>
       <a href="#contact">Contact</a>
@@ -211,34 +212,107 @@
     <!-- ---- end project cards ---- -->
   </section>
 
+
+  <!-- ===================== OPEN SOURCE ===================== -->
+  <section id="open-source" class="section">
+    <h2 class="section-title">Open source</h2>
+    <p class="section-intro">
+      Small libraries for the parts of an agent system that have to be reliable
+      rather than impressive: deciding what an agent may do, proving where an
+      answer came from, and measuring whether a change actually helped. All five
+      are public, MIT licensed and tested, 149 tests between them.
+    </p>
+    <ul class="cert-list">
+      <li class="cert">
+        <div class="cert-main">
+          <span class="cert-name">on-duty</span>
+          <span class="cert-issuer">Decides which agent skills are switched on. The model proposes, deterministic code decides, and a skill's declared capabilities are enforced instead of advisory. 494 lines, 20 tests, zero runtime dependencies, and a 360-call benchmark whose null result is published alongside the wins.</span>
+        </div>
+        <div class="cert-meta">
+          <a class="cert-verify" href="https://github.com/jamiendreaj/on-duty" target="_blank" rel="noopener">View code &#8599;</a>
+          <span class="cert-year">TypeScript</span>
+        </div>
+      </li>
+      <li class="cert">
+        <div class="cert-main">
+          <span class="cert-name">document-extraction-agent</span>
+          <span class="cert-issuer">Pulls structured fields out of a contract. Every field carries the words it came from, and a field whose words are not in the document is deleted rather than flagged. 58 tests.</span>
+        </div>
+        <div class="cert-meta">
+          <a class="cert-verify" href="https://github.com/jamiendreaj/document-extraction-agent" target="_blank" rel="noopener">View code &#8599;</a>
+          <span class="cert-year">TypeScript</span>
+        </div>
+      </li>
+      <li class="cert">
+        <div class="cert-main">
+          <span class="cert-name">agent-evals</span>
+          <span class="cert-issuer">An evaluation harness for LLM agents: code graders, a calibrated model judge, and a baseline comparison that says whether a change actually helped. 35 tests.</span>
+        </div>
+        <div class="cert-meta">
+          <a class="cert-verify" href="https://github.com/jamiendreaj/agent-evals" target="_blank" rel="noopener">View code &#8599;</a>
+          <span class="cert-year">JavaScript</span>
+        </div>
+      </li>
+      <li class="cert">
+        <div class="cert-main">
+          <span class="cert-name">grounded-agents</span>
+          <span class="cert-issuer">A framework for agents that must refuse things: grounded in a document, guardrails that run after the model finishes, and one sentence saying why a draft cannot be sent. 18 tests.</span>
+        </div>
+        <div class="cert-meta">
+          <a class="cert-verify" href="https://github.com/jamiendreaj/grounded-agents" target="_blank" rel="noopener">View code &#8599;</a>
+          <span class="cert-year">TypeScript</span>
+        </div>
+      </li>
+      <li class="cert">
+        <div class="cert-main">
+          <span class="cert-name">mobile-api-proxy</span>
+          <span class="cert-issuer">Keeps a third-party API key off the device: a Cloudflare Worker that holds the secret server-side. 76 lines, 18 tests, zero dependencies, running in production behind a shipped iOS app.</span>
+        </div>
+        <div class="cert-meta">
+          <a class="cert-verify" href="https://github.com/jamiendreaj/mobile-api-proxy" target="_blank" rel="noopener">View code &#8599;</a>
+          <span class="cert-year">JavaScript</span>
+        </div>
+      </li>
+    </ul>
+    <p class="section-intro" style="margin-top:28px">
+      <a href="https://github.com/jamiendreaj" target="_blank" rel="noopener">All repositories on GitHub &#8599;</a>
+    </p>
+  </section>
+
   <!-- ===================== STORY ===================== -->
   <section id="story" class="section story">
     <h2 class="section-title">Short story</h2>
     <div class="story-body">
       <p>
-        I came to the United States alone at 24, by way of Albania and Italy,
-        speaking four languages and carrying one belief: you can build the life
-        you want if you learn fast and outwork the room.
+        I didn't come to engineering the usual way. Nine years in real estate,
+        where nobody pays you unless the deal closes, taught me to read a room,
+        catch the detail everyone else missed, and stay calm when a lot of
+        money was on the line. Deals collapsed. I learned to start the next one
+        the same afternoon. None of that was engineering. All of it is what
+        makes me useful when there's a customer on the call.
       </p>
       <p>
-        For nine years I did exactly that in real estate — closing high-stakes
-        deals across New York and Las Vegas as both agent and team leader.
-        Reading people, spotting the detail everyone else missed, and staying
-        calm when a lot of money was on the line. Those are security instincts
-        before they're sales instincts.
+        Then I wanted to make the thing instead of selling it, so I taught
+        myself to build. Not by going back to school, but by shipping: four iOS
+        apps through the full App Store pipeline, backends included, and an
+        e-commerce operation I built and automated end to end. I learned to
+        understand systems from the inside: how they're made, and how they
+        break.
       </p>
       <p>
-        Then I taught myself to build. Not by going back to school, but by
-        actually shipping — four iOS apps through the full App Store pipeline,
-        and an e-commerce operation I built and automated end to end. I
-        learned to understand systems from the inside: how they're made, and how
-        they break. In 2025 I went deeper still, earning the Google Cybersecurity
-        Certificate and a stack of security and IT credentials.
+        This year I went past apps. I've been building the unglamorous half of
+        agent systems: a library that decides what an agent is allowed to
+        switch on, an extraction agent that deletes any field it can't point to
+        in the source document, and a harness that measures whether a change
+        actually helped. It's open source, it's tested, and where I make a
+        claim there's a benchmark behind it — including the one result that
+        showed no effect, which I published too.
       </p>
       <p>
-        I'm looking for a role where I can build, solve real
-        problems, and keep growing — on a team that values someone hands-on,
-        resourceful, and relentless about finishing what she starts.
+        I'm looking for an engineering team building with LLMs in production,
+        where the job is making agents behave reliably rather than
+        impressively, and where someone who ships, reads the crash reports, and
+        says plainly what didn't work is worth having.
       </p>
     </div>
   </section>
