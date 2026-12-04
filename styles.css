@@ -583,3 +583,58 @@ a:focus-visible,
   .aurora { opacity: 0.35; }
 }
 
+
+/* ===================== STUDY ===================== */
+.study-table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--card);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+}
+.study-table {
+  width: 100%;
+  min-width: 460px;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+.study-table th {
+  text-align: right;
+  font-weight: 600;
+  color: var(--text-dim);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--hairline);
+  white-space: nowrap;
+}
+.study-table th:first-child,
+.study-table td:first-child { text-align: left; }
+.study-table td {
+  text-align: right;
+  padding: 13px 18px;
+  border-bottom: 1px solid rgba(180, 220, 235, 0.07);
+  white-space: nowrap;
+}
+.study-table tbody tr:last-child td { border-bottom: none; }
+.study-table .num {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+.study-table .study-win td {
+  background: rgba(143, 227, 240, 0.1);
+  color: var(--text);
+  font-weight: 600;
+}
+.study-table .study-win td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
+.study-note { margin-top: 20px; }
+
+@media (max-width: 560px) {
+  .study-table { font-size: 0.85rem; min-width: 360px; }
+  .study-table th, .study-table td { padding: 10px 11px; }
+  .study-table th { font-size: 0.74rem; letter-spacing: 0.02em; }
+}

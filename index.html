@@ -4,7 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jamie Ndreaj — AI Engineer</title>
-  <meta name="description" content="Self-taught engineer who ships. Four iOS apps on the App Store, seven Anthropic certifications, and open source agent tooling with published benchmarks. US and EU citizen." />
+  <meta name="description" content="Self-taught engineer who ships. Four iOS apps on the App Store, seven Anthropic certifications, and open source agent tooling, and a published measurement study on
+      where paying for a bigger model stops buying better results. US and EU citizen." />
   <meta name="theme-color" content="#050a12" />
   <link rel="canonical" href="https://jamiendreaj.github.io/" />
   <!-- inline favicon, so no extra request and no missing-file risk -->
@@ -51,6 +52,7 @@
       <a href="#experience">Experience</a>
       <a href="#certs">Certifications</a>
       <a href="#work">Work</a>
+      <a href="#study">Study</a>
       <a href="#open-source">Open source</a>
       <a href="#education">Education</a>
       <a href="#story">Story</a>
@@ -214,6 +216,54 @@
 
 
   <!-- ===================== OPEN SOURCE ===================== -->
+  <!-- ===================== STUDY ===================== -->
+  <section id="study" class="section">
+    <h2 class="section-title">A study I published</h2>
+    <p class="section-intro">
+      Everyone publishes that their small cheap model matched the big expensive
+      one. Nobody publishes where that stops being true. So I measured it: one
+      support-ticket routing task, one split fixed at a seed and written to disk
+      so every method is graded on the identical 1,000 held-out rows, and every
+      cost read from the API&rsquo;s own token counts rather than estimated.
+    </p>
+
+    <div class="study-table-wrap">
+      <table class="study-table">
+        <thead>
+          <tr><th>Method</th><th>macro-F1</th><th>Cost / 1,000</th></tr>
+        </thead>
+        <tbody>
+          <tr class="study-win">
+            <td>Word counting, laptop CPU</td><td class="num">0.880</td><td class="num">nothing</td>
+          </tr>
+          <tr><td>Fine-tuned encoder, GPU</td><td class="num">0.856</td><td class="num">by the hour</td></tr>
+          <tr><td>Claude Sonnet, few-shot</td><td class="num">0.769</td><td class="num">$0.53</td></tr>
+          <tr><td>Claude Opus, few-shot</td><td class="num">0.726</td><td class="num">$1.09</td></tr>
+          <tr><td>Same model, untrained</td><td class="num">0.366</td><td class="num">by the hour</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="section-intro study-note">
+      This is <em>not</em> &ldquo;small beats big&rdquo;. The same small model, untrained,
+      came last of everything. Size was never what won. The cheap method had fit
+      20,010 of that company&rsquo;s own tickets and the frontier model had seen twenty.
+      Noise is learnable, and nothing is cleverer about a company&rsquo;s quirks than its
+      own history.
+    </p>
+    <p class="section-intro study-note">
+      A second finding no pricing page carries: on the most expensive model
+      extended thinking cannot be switched off, only turned down, and up to 345
+      answers in 1,000 came back as something other than a usable label. I wrote
+      my prediction down before spending a cent. It was wrong, and it is published
+      next to the reason it was wrong.
+    </p>
+    <p class="section-intro" style="margin-top:22px">
+      <a href="https://github.com/jamiendreaj/when-small-wins" target="_blank" rel="noopener">Read the study and run it yourself &#8599;</a>
+      &nbsp;&middot;&nbsp; trains in four seconds on a laptop, no GPU and no API key
+    </p>
+  </section>
+
   <section id="open-source" class="section">
     <h2 class="section-title">Open source</h2>
     <p class="section-intro">
